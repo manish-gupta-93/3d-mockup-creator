@@ -14,7 +14,7 @@ export function EditorPage() {
   };
 
   return (
-    <div className="w-full h-screen flex overflow-hidden bg-gray-50">
+    <div className="w-full h-full flex overflow-hidden bg-gray-50">
       <Sidebar 
         modelType={store.modelType}
         setModelType={store.setModelType}
